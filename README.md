@@ -1,3 +1,9 @@
+## important links:
+
+[source repo](https://github.com/FullstackAcademy/vending-machine.git)
+
+---
+
 # Vending Machine
 
 ## Instructions
